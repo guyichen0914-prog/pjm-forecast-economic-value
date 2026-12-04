@@ -1,0 +1,8 @@
+joblib
+lightgbm
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy>=1.9
+xgboost
