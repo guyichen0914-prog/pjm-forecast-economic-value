@@ -1,0 +1,17 @@
+item,definition
+Primary target,Real-Time Total LMP (total_lmp_rt)
+Forecast unit,One PNode × one physical UTC hour
+Forecast decision structure,One common forecast origin for each next-24-physical-hour block
+Forecast horizons,1 through 24 hours ahead
+Training period,2024-01-01 05:00 UTC through 2024-12-31 23:00 UTC
+Validation period,2025-01-01 00:00 UTC through 2025-12-31 23:00 UTC
+Final test period,2026-01-01 00:00 UTC through 2026-10-01 03:00 UTC
+Model-selection rule,Hyperparameters/specifications selected using 2025 validation only
+Final-test rule,2026 test data must not be used for model or hyperparameter selection
+Final refit rule,"After specification is locked, refit using 2024+2025 before forecasting 2026"
+Benchmark 1,Seasonal24: forecast P_t using realized RT LMP at t-24
+Benchmark 2,Seasonal168: forecast P_t using realized RT LMP at t-168
+Information-set rule,Every feature must have become available at or before the common forecast origin
+Canonical time,UTC physical hours; EPT retained for economic interpretation
+Primary accuracy metrics,"MAE, RMSE, Bias ($/MWh)"
+MAPE,Not used because electricity prices can be zero or negative
