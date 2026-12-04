@@ -1,0 +1,6 @@
+model,nodes_won,node_win_rate
+RandomForest,128,0.8533333333333334
+LightGBM,11,0.07333333333333333
+XGBoost,6,0.04
+LinearRegression_OLS,5,0.03333333333333333
+Seasonal24,0,0.0
